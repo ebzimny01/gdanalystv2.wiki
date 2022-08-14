@@ -1,0 +1,3 @@
+You can now customize which specific games you want to analyze, whether ALL games, or just Human coached games, or even unselecting Exhibition games if you wish. I also made a minor change to the score - the link will open up the GD box score in a new window.
+
+![Added Switchboxes and Box Score Links](https://github.com/ebzimny01/gdanalystv2/blob/master/images/switchboxes%20and%20box%20score%20links.jpg)
