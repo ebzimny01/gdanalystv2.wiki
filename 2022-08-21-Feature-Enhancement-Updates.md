@@ -1,0 +1,7 @@
+### Summary of feature enhancements deployed
+1. Added switches to toggle on/off the display of Charts and the Search Filters. This is useful if you have a small display and want to quickly show/hide these elements. In the referenced image below, the switch toggles are highlighted in Yellow.
+2. Added what is called a "Search Builder". It offers more advanced methods of filtering the data in the table. You can filter by any column in the table and combine AND/OR logic to customize the filtering behavior further. In the referenced image below, the Search Builder is highlighted in Blue.
+3. Added a column called "Scr" which indicates the scoring margin of the offensive team. A positive number means the offensive team is ahead by that many points. A negative number means the offensive team is behind that many points. This was a gap compared to the Yatzr tool. In the referenced image below, the "Scr" column is highlighted in Orange.
+4. In order to save space and reduce the width of the table, by default I have hidden the Prx (Pass Results Extra Detail), YPEN (Yards Penalty), H (Home Score), A (Away Score) columns. If you want to see these columns, click the Column Visibility button and enable them.
+
+![GDAnalyst Screen Shot](https://github.com/ebzimny01/gdanalystv2/blob/master/images/gdanalyst%20switches%20searchbuilder%20scoremargin.jpg)
